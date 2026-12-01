@@ -1,5 +1,5 @@
 # Written by .github/workflows/sync-servers.yml to keep this repo
 # active, so GitHub does not disable its schedule. Do not edit.
-date: 2026-11-30
-last run: 2026-11-30 02:30:03 UTC
+date: 2026-12-01
+last run: 2026-12-01 02:34:21 UTC
 last sync: success
